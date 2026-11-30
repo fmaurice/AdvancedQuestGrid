@@ -1,0 +1,19 @@
+# BigWigs packager configuration: https://github.com/BigWigsMods/packager
+package-as: AdvancedQuestGrid
+
+enable-nolib-creation: no
+
+ignore:
+  - scripts
+  - .github
+  - .gitignore
+  - media/logo.svg
+  - media/logo-400.png
+  - media/logo-1024.png
+
+# CurseForge project slugs. Check the exact QuestieDB / Questie slugs on CurseForge
+# before the first upload ("Relations" tab of their project pages).
+required-dependencies:
+  - questiedb
+optional-dependencies:
+  - questie

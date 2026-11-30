@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#3a2b1b"/>
+      <stop offset="1" stop-color="#110c07"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d27a"/>
+      <stop offset="0.5" stop-color="#d9a441"/>
+      <stop offset="1" stop-color="#9a6a1e"/>
+    </linearGradient>
+    <linearGradient id="parch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2117"/>
+      <stop offset="1" stop-color="#1b140d"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Background tile with double gold frame -->
+  <rect x="8" y="8" width="496" height="496" rx="72" fill="url(#bg)"/>
+  <rect x="8" y="8" width="496" height="496" rx="72" fill="none" stroke="url(#gold)" stroke-width="14"/>
+  <rect x="30" y="30" width="452" height="452" rx="56" fill="none" stroke="#d9a441" stroke-opacity="0.35" stroke-width="3"/>
+
+  <!-- The grid -->
+  <g filter="url(#shadow)">
+    <rect x="78" y="96" width="356" height="300" rx="18" fill="url(#parch)" stroke="#d9a441" stroke-opacity="0.55" stroke-width="4"/>
+    <!-- header -->
+    <path d="M78 114 a18 18 0 0 1 18 -18 h320 a18 18 0 0 1 18 18 v42 h-356 z" fill="url(#gold)"/>
+    <rect x="104" y="118" width="108" height="16" rx="8" fill="#3a2610"/>
+    <rect x="236" y="118" width="72" height="16" rx="8" fill="#3a2610"/>
+    <!-- sort arrow -->
+    <path d="M340 136 l14 -20 l14 20 z" fill="#3a2610"/>
+    <!-- column divider -->
+    <rect x="320" y="156" width="3" height="240" fill="#d9a441" fill-opacity="0.25"/>
+    <!-- rows -->
+    <g>
+      <rect x="78" y="156" width="356" height="60" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="104" y="178" width="150" height="16" rx="8" fill="#e8dfd0"/>
+      <circle cx="372" cy="186" r="15" fill="#40c040"/>
+
+      <rect x="104" y="238" width="190" height="16" rx="8" fill="#e8dfd0" fill-opacity="0.85"/>
+      <circle cx="372" cy="246" r="15" fill="#ffb02e"/>
+
+      <rect x="78" y="276" width="356" height="60" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="104" y="298" width="120" height="16" rx="8" fill="#e8dfd0" fill-opacity="0.7"/>
+      <circle cx="372" cy="306" r="15" fill="#ffd100"/>
+
+      <rect x="104" y="358" width="170" height="16" rx="8" fill="#e8dfd0" fill-opacity="0.5"/>
+      <circle cx="372" cy="366" r="15" fill="#7d7d7d"/>
+    </g>
+  </g>
+
+  <!-- Quest badge -->
+  <g filter="url(#shadow)">
+    <circle cx="404" cy="406" r="66" fill="#1a120a" stroke="url(#gold)" stroke-width="11"/>
+    <path d="M392 358 h24 l-4.5 62 h-15 z" fill="url(#gold)"/>
+    <circle cx="404" cy="444" r="12" fill="url(#gold)"/>
+  </g>
+</svg>
